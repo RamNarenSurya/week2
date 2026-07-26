@@ -2,7 +2,7 @@
   "name": "week2",
   "version": "0.1.0",
   "private": true,
-  "home":"https://github.com/RamNarenSurya/week2",
+  "home":"https://RamNarenSurya.github.io/week2",
   "dependencies": {
     "@testing-library/dom": "^10.4.1",
     "@testing-library/jest-dom": "^6.9.1",
